@@ -1,22 +1,22 @@
-# 🧠 Retrieval-Augmented Generation (RAG) with Google Gemini & LangGraph
+# Retrieval-Augmented Generation (RAG) with Google Gemini & LangGraph
 
 This project is a fully working example of **Retrieval-Augmented Generation (RAG)** using **LangChain**, **LangGraph**, and **Google Gemini (gemini-2.5-flash)**. It combines document retrieval from external sources (PDFs or URLs) and large language model (LLM) reasoning for answering user queries based on real data.
 
 ---
 
-## 📌 Features
+## Features
 
-- 🔗 Load documents from PDF or web URLs
-- ✂️ Chunk documents into vectorized segments for semantic search
-- 📥 Embed with `GoogleGenerativeAIEmbeddings`
-- 🧠 Answer generation using `gemini-2.5-flash`
-- 🔍 Tool-based vector similarity search (RAG)
-- 🧩 Modular graph flow using `LangGraph`
-- 💾 In-memory vector store for fast prototyping
+- Load documents from PDF or web URLs
+- Chunk documents into vectorized segments for semantic search
+- Embed with `GoogleGenerativeAIEmbeddings`
+- Answer generation using `gemini-2.5-flash`
+- Tool-based vector similarity search (RAG)
+- Modular graph flow using `LangGraph`
+- In-memory vector store for fast prototyping
 
 ---
 
-## ⚙️ Setup
+## Setup
 
 ### 1. Install dependencies
 
@@ -39,7 +39,7 @@ Alternatively, they will be asked interactively via `getpass` in the script.
 
 ---
 
-## 📄 How It Works
+## How It Works
 
 1. **Load documents** using `UnstructuredURLLoader` or `PyPDFLoader`
 2. **Split content** into smaller chunks with `RecursiveCharacterTextSplitter`
@@ -53,7 +53,7 @@ Alternatively, they will be asked interactively via `getpass` in the script.
 
 ---
 
-## 🚀 Run the Graph
+## Run the Graph
 
 ```python
 input_message = "berikan kesimpulan dari projek ini"
@@ -68,17 +68,8 @@ for step in graph.stream(
 
 ---
 
-## 📂 Example PDF Used
 
-Replace with your own:
-
-```python
-docs = load_documents(pdf_paths=["25470-75676580933-3-PB.pdf"])
-```
-
----
-
-## ✅ Output Example
+## Output Example
 
 ```
 Source: {page_number: 1, source: "25470-...pdf"}
@@ -90,15 +81,9 @@ Penelitian ini bertujuan untuk ...
 
 ---
 
-## 🧩 Tools & Models Used
+## Tools & Models Used
 
 - LangChain
 - LangGraph
 - GoogleGenerativeAI (Gemini)
 - Python 3.9+
-
----
-
-## 📜 License
-
-MIT License
